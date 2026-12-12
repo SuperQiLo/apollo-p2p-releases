@@ -9,7 +9,21 @@
 
 ---
 
-## 📦 下载清单（最新版本 v1.0.0）
+## v1.2.2 预发布
+
+[打开 v1.2.2 下载页](https://github.com/SuperQiLo/apollo-p2p-releases/releases/tag/v1.2.2)。本次改进了手机重连、自动码率恢复、设备接管、文件传输校验和服务端升级回退。手机可在首页「连接诊断」查看握手与打洞耗时。
+
+| 平台 | 版本 | 下载文件 |
+|---|---|---|
+| Linux amd64 / arm64 | 1.2.0 | `apollo-p2p-server-1.2.0-linux.run` |
+| Windows x64 | 1.2.0 | `ApolloRemote-Setup-1.2.0.exe` |
+| Android 12+ arm64 | 1.2.2 | `artemis-apollo-p2p-latest.apk` |
+
+从同一发布页下载 `SHA256SUMS.txt` 并校验。先备份配置和数据库，按服务端、Windows、Android 的顺序升级。已安装的主控机使用 `sudo ./apollo-p2p-server-1.2.0-linux.run upgrade`，服务会短暂重启。电脑和服务端已经是 `1.2.0` 时只需覆盖安装手机端。不同发布页的 APK 同名，请核对版本标签。
+
+预发布仍需验证长时蜂窝直连、切网和真实 TURN 弱网等场景。以下下载清单和部署示例对应稳定版。
+
+## 下载清单（稳定版 v1.0.0）
 
 请前往 [**GitHub Releases（Latest）**](https://github.com/SuperQiLo/apollo-p2p-releases/releases/latest) 下载对应平台安装包（每次发布提供 **3 个正式安装包 + 校验与构建溯源清单**）：
 
